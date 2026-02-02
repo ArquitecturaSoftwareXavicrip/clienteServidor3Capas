@@ -40,6 +40,24 @@ export const contratosAPI = {
   delete: (id) => api.delete(`/contratos/${id}`),
 };
 
+// Empleados API
+export const empleadosAPI = {
+  getAll: () => api.get('/empleados'),
+  getById: (id) => api.get(`/empleados/${id}`),
+  create: (data) => api.post('/empleados', data),
+  update: (id, data) => api.put(`/empleados/${id}`, data),
+  delete: (id) => api.delete(`/empleados/${id}`),
+};
+
+// Proveedores API
+export const proveedoresAPI = {
+  getAll: () => api.get('/proveedores'),
+  getById: (id) => api.get(`/proveedores/${id}`),
+  create: (data) => api.post('/proveedores', data),
+  update: (id, data) => api.put(`/proveedores/${id}`, data),
+  delete: (id) => api.delete(`/proveedores/${id}`),
+};
+
 export default api;
 
 
