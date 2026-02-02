@@ -4,7 +4,7 @@
  */
 import axios from 'axios';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || '/api';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
@@ -47,6 +47,15 @@ export const empleadosAPI = {
   create: (data) => api.post('/empleados', data),
   update: (id, data) => api.put(`/empleados/${id}`, data),
   delete: (id) => api.delete(`/empleados/${id}`),
+};
+
+// Proveedores API
+export const proveedoresAPI = {
+  getAll: () => api.get('/proveedores'),
+  getById: (id) => api.get(`/proveedores/${id}`),
+  create: (data) => api.post('/proveedores', data),
+  update: (id, data) => api.put(`/proveedores/${id}`, data),
+  delete: (id) => api.delete(`/proveedores/${id}`),
 };
 
 export default api;

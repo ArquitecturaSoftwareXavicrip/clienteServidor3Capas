@@ -7,6 +7,7 @@ import EmpresaView from './views/EmpresaView';
 import ServicioView from './views/ServicioView';
 import ContratoView from './views/ContratoView';
 import EmpleadoView from './views/EmpleadoView';
+import ProveedorView from './views/ProveedorView';
 import './App.css';
 
 function App() {
@@ -22,6 +23,8 @@ function App() {
         return <ContratoView />;
       case 'empleados':
         return <EmpleadoView />;
+      case 'proveedores':
+        return <ProveedorView />;
       default:
         return <EmpresaView />;
     }
@@ -56,6 +59,12 @@ function App() {
             onClick={() => setCurrentView('empleados')}
           >
             Empleados
+          </button>
+          <button
+            className={currentView === 'proveedores' ? 'active' : ''}
+            onClick={() => setCurrentView('proveedores')}
+          >
+            Proveedores
           </button>
         </div>
       </div>
